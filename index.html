@@ -437,27 +437,174 @@
     .support-chat-form{display:grid;grid-template-columns:1fr 42px;gap:8px;padding:12px;border-top:1px solid rgba(255,255,255,.09);background:#11151b}.support-chat-form input{min-width:0;height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.12);border-radius:13px;outline:0;color:#fff;background:rgba(255,255,255,.055);font:inherit;font-size:12px}.support-chat-form input:focus{border-color:rgba(255,196,0,.58);box-shadow:0 0 0 3px rgba(255,196,0,.08)}.support-chat-form button{height:42px;border:1px solid rgba(255,231,150,.7);border-radius:13px;color:#0b0e13;background:linear-gradient(145deg,#ffe580,#ffb000);font-size:18px;font-weight:900;cursor:pointer}
     @media(max-width:680px){.chat{right:12px!important;bottom:12px!important}.back-top{right:12px!important;bottom:72px!important}.support-chat{right:12px;bottom:72px;width:calc(100vw - 24px);max-height:calc(100dvh - 92px);border-radius:20px}.support-chat-messages{height:min(238px,34dvh)}}
     @media(prefers-reduced-motion:reduce){.symbiosis-map:before,.symbiosis-map:after,.synergy-orbit,.synergy-node{animation:none}.member-submit{transition:none}}
+
+    /* APPROVED CONTENT REVISION — LOCAL REVIEW */
+    body{font-size:16.333px}
+    main section:not(.hero) .eyebrow{font-size:14.667px}
+    p{hyphens:none;overflow-wrap:normal;word-break:normal;text-wrap:pretty}
+    .hero-copy .lead,
+    .section-head>p,
+    .audience-head>p:last-child,
+    .benefits-head>p:last-child,
+    .symbiosis-copy>p:not(.eyebrow),
+    .member-form-panel>p:not(.eyebrow){max-width:68ch;text-wrap:balance}
+    .audience-head>p:last-child{margin-left:auto;margin-right:auto}
+    .keep{white-space:nowrap}
+    main{display:flex;flex-direction:column}
+    .hero{order:1}.hero-marquee{order:2}.metrics{order:3}.offers{order:4}.audience{order:5}.benefits{order:6}.symbiosis{order:7}.hot-news{order:8}.member-register{order:9}
+    .strategic-partners,.revenue-trust,.ecosystem,.testimonials,.community-marquee{display:none}
+    .header-inner{gap:20px}
+    .header nav{gap:10px;margin-left:6px}
+    .nav-item{position:relative}
+    .nav-trigger{display:flex;align-items:center;gap:5px;padding:27px 9px;border:0;color:inherit;background:transparent;font:inherit;font-weight:700;cursor:pointer}
+    .nav-trigger:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+    .nav-item:hover .nav-trigger:after,.nav-item:focus-within .nav-trigger:after{transform:rotate(225deg) translate(-1px,-1px)}
+    .nav-menu{position:absolute;top:calc(100% - 8px);left:0;width:245px;padding:9px;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:rgba(14,17,23,.97);box-shadow:0 24px 60px rgba(0,0,0,.42);backdrop-filter:blur(18px);opacity:0;visibility:hidden;transform:translateY(9px);transition:.2s}
+    .nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{opacity:1;visibility:visible;transform:none}
+    .nav-menu a{display:block;padding:10px 11px;border-radius:10px;color:#d5d8de;font-size:12px}
+    .nav-menu a:hover,.nav-menu a:focus{color:#ffc400;background:rgba(255,196,0,.08)}
+    .mobile-group{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .mobile-group:last-child{border-bottom:0}
+    .mobile-group strong{display:block;padding:7px 14px;color:#ffc400;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+    .mobile-group a{padding:9px 14px}
+    .hero-actions .btn.secondary{color:#fff;border-color:rgba(255,255,255,.24);background:rgba(12,15,20,.48);backdrop-filter:blur(14px)}
+    .hero-actions .micro-note{flex-basis:100%;margin-top:-8px}
+    .metrics-title{text-transform:uppercase}
+    .campaign-page{grid-template-columns:repeat(4,1fr)}
+    .campaign-page .campaign:nth-child(5){display:none}
+    .audience-head{max-width:900px}
+    .audience-grid{grid-template-columns:repeat(5,1fr)}
+    .audience-card,.audience-card:nth-child(4),.audience-card:nth-child(5){grid-column:auto}
+    .audience-copy p{font-size:13px;line-height:1.6}
+    .audience-cta{display:flex;justify-content:center;margin-top:26px}
+    .audience-cta .btn{color:#fff;border-color:#0b0e13;background:#0b0e13}
+
+    .benefits{position:relative;overflow:hidden;color:#f7f8fa;background:radial-gradient(circle at 78% 18%,rgba(255,196,0,.12),transparent 27%),#0b0e13}
+    .benefits:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background-image:linear-gradient(rgba(255,255,255,.8) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.8) 1px,transparent 1px);background-size:56px 56px}
+    .benefits>.wrap{position:relative}
+    .benefits-head{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end;margin-bottom:34px}
+    .benefits-head p:last-child{margin:0;color:#a8adb7;line-height:1.75}
+    .benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .benefit-card{min-height:205px;padding:24px;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.1);border-radius:24px;background:#1c1d20;transition:transform .3s,border-color .3s}
+    .benefit-card:hover{transform:translateY(-5px);border-color:rgba(255,196,0,.4)}
+    .benefit-icon{width:46px;height:46px;margin-bottom:34px;display:grid;place-items:center;border:1px solid rgba(255,230,135,.56);border-radius:15px;color:#0b0e13;background:linear-gradient(145deg,#ffe681,#ffb600);box-shadow:inset 0 1px rgba(255,255,255,.8),0 12px 30px rgba(255,174,0,.14);font-size:18px;font-weight:900}
+    .benefit-card h3{margin-bottom:9px;color:#fff}
+    .benefit-card p{margin:0;color:#a7abb4;font-size:13px;line-height:1.58}
+    .benefit-summary{margin-top:18px;display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:14px}
+    .benefit-offer,.benefit-total{min-height:145px;padding:24px;border:1px solid rgba(255,255,255,.1);border-radius:24px;background:#14171d}
+    .benefit-offer{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}
+    .benefit-offer small{color:#ffc400;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .benefit-offer strong{display:block;margin:12px 0 18px;font-size:18px;line-height:1.35}
+    .benefit-offer a{color:#ffc400;font-weight:800}
+    .benefit-total{color:#0b0e13;background:linear-gradient(135deg,#ffe172,#ffc400 56%,#f2a500)}
+    .benefit-total small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .benefit-total strong{display:block;margin:13px 0 6px;font-size:clamp(34px,4vw,54px);line-height:1}
+    .benefit-total span{font-weight:700}
+
+    .symbiosis{color:#0b0e13;background:linear-gradient(145deg,#fff9ea 0%,#fff3d1 55%,#f8e5b7 100%)}
+    .symbiosis-copy .eyebrow{color:#0b0e13;background:rgba(255,255,255,.68)}
+    .inventory-list{display:grid;gap:10px;margin-top:25px}
+    .inventory-list span{display:flex;align-items:center;gap:10px;color:#252219;font-weight:700}
+    .inventory-list span:before{content:"";width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#ffc400;box-shadow:0 0 0 5px rgba(255,196,0,.14)}
+    .inventory-cta{margin-top:28px;color:#fff!important;border-color:#0b0e13!important;background:#0b0e13!important}
+
+    .hot-news{position:relative;color:#fff;background:#0b0e13}
+    .hot-news .section-head{align-items:center}
+    .hot-news-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:16px}
+    .news-card{position:relative;min-height:410px;overflow:hidden;border:1px solid rgba(255,255,255,.1);border-radius:28px;background:#1c1d20}
+    .news-card:not(.featured){min-height:330px}
+    .news-image{position:absolute;inset:0;background-position:center;background-size:cover;transition:transform .8s}
+    .news-card:hover .news-image{transform:scale(1.06)}
+    .news-card:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,9,13,.98),rgba(7,9,13,.08) 72%)}
+    .news-copy{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:25px}
+    .news-copy small{color:#ffc400;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .news-copy h3{margin:10px 0 8px;color:#fff;font-size:18px}
+    .news-copy p{margin:0;color:#b6bac2;font-size:13px}
+    .member-register{padding-top:70px}
+    .final-cta-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+    .final-cta-actions .support-inline{color:#0b0e13;border-color:rgba(11,14,19,.25);background:rgba(255,255,255,.45)}
+    .member-form-panel>p:not(.eyebrow){font-size:15px;line-height:1.7}
+    footer .footer-grid{grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:28px}
+    .social-links{display:flex;gap:8px;margin-top:15px}
+    .social-links a{width:38px;height:38px;margin:0;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);border-radius:12px;color:#ffc400;background:#11151b;font-weight:900}
+
+    @media(max-width:1100px){
+      .header nav{gap:2px}.nav-trigger{padding-inline:6px}.logo{width:166px}.auth .btn{padding-inline:14px}
+      .benefit-grid{grid-template-columns:repeat(2,1fr)}
+      footer .footer-grid{grid-template-columns:1.3fr 1fr 1fr}
+    }
+    @media(max-width:980px){
+      .campaign-page{grid-template-columns:repeat(2,1fr)}
+      .audience-grid{grid-template-columns:1fr 1fr}.audience-card,.audience-card:nth-child(4),.audience-card:nth-child(5){grid-column:auto}
+      .benefits-head{grid-template-columns:1fr;gap:12px}.benefit-summary{grid-template-columns:1fr 1fr}.benefit-total{grid-column:1/-1}
+      .hot-news-grid{grid-template-columns:1fr 1fr}.news-card.featured{grid-column:1/-1}
+    }
+    @media(max-width:680px){
+      body{font-size:16.333px}
+      .hero-actions{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:10px}.hero-actions .btn{width:100%;padding-inline:12px;text-align:center}.hero-actions .micro-note{grid-column:1/-1;margin:2px 0 0}
+      .campaign-page{grid-template-columns:repeat(2,1fr)}
+      .audience-grid{grid-template-columns:1fr}.audience-card{display:flex;min-height:132px}.audience-card img{flex:0 0 38%;width:38%}
+      .benefit-grid,.benefit-summary,.hot-news-grid{grid-template-columns:1fr}.benefit-total,.news-card.featured{grid-column:auto}
+      .benefit-card{min-height:0;padding:17px;display:grid;grid-template-columns:42px 1fr;gap:0 13px}.benefit-icon{grid-row:1/3;width:42px;height:42px;margin:0;border-radius:13px}.benefit-card h3{margin:2px 0 6px}.benefit-card p{font-size:12px}
+      .news-card,.news-card:not(.featured){min-height:330px}
+      footer .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+    }
+    @media(max-width:420px){
+      .hero-actions{grid-template-columns:1fr}.hero-actions .micro-note{grid-column:auto}
+      .campaign-page{grid-template-columns:1fr 1fr}
+      .campaign-body{padding:11px}.campaign-image{min-height:72px}.commission{font-size:15px}
+      footer .footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}
+    }
   </style>
+  <script>
+    if (location.hash.includes("figmacapture")) {
+      document.documentElement.style.width = "1600px";
+      document.documentElement.style.minWidth = "1600px";
+      addEventListener("DOMContentLoaded", () => {
+        document.body.style.width = "1600px";
+        document.body.style.minWidth = "1600px";
+        const captureStyle = document.createElement("style");
+        captureStyle.textContent = `
+          .reveal,.split-word{opacity:1!important;transform:none!important;transition:none!important}
+          .preloader,.cursor-dot,.cursor-ring,.back-top,.support-chat{display:none!important}
+          *,*:before,*:after{animation-play-state:paused!important}
+        `;
+        document.head.appendChild(captureStyle);
+      }, { once: true });
+    }
+  </script>
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
 </head>
 <body>
   <div class="preloader" id="preloader"><div class="preloader-inner"><div class="loader-ring"></div><div class="loader-word">XFILIATE</div><div class="loader-sub">ĐANG TẢI TRẢI NGHIỆM</div></div></div>
   <div class="cursor-dot" id="cursorDot"></div><div class="cursor-ring" id="cursorRing"></div>
   <header class="header"><div class="wrap header-inner">
     <a href="#" class="logo"><img src="assets/x-filiate-final.svg" alt="X-Filiate"></a>
-    <nav aria-label="Điều hướng chính"><a href="#offers">Chương Trình</a><a href="#offers">Ưu Đãi</a><a href="#ecosystem">Về Chúng tôi</a><a href="#blog">Blog</a><a href="#ecosystem">Hệ Sinh Thái ▾</a></nav>
+    <nav aria-label="Điều hướng chính">
+      <a class="nav-trigger" href="#">Trang chủ</a>
+      <div class="nav-item"><button class="nav-trigger" type="button">Về XFILIATE</button><div class="nav-menu"><a href="#about">Giới thiệu</a><a href="#news">Tin tức &amp; Sự kiện</a><a href="#careers">Tuyển dụng</a><a href="#contact">Liên hệ</a></div></div>
+      <div class="nav-item"><button class="nav-trigger" type="button">Publisher</button><div class="nav-menu"><a href="#benefits">Chính sách Đối tác Publisher</a><a href="#register">Hỗ trợ Publisher mới</a><a href="#faq">FAQ</a></div></div>
+      <div class="nav-item"><button class="nav-trigger" type="button">Brand</button><div class="nav-menu"><a href="#inventory">Hệ sinh thái</a></div></div>
+      <a class="nav-trigger" href="#inventory">Tài nguyên</a>
+    </nav>
     <div class="auth"><a class="btn small" href="#login">Đăng nhập</a><a class="btn small primary" href="#register">Đăng ký</a></div>
     <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-menu.png" alt=""></button>
   </div></header>
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="mobile-panel" role="dialog" aria-modal="true"><div class="mobile-head"><strong>Khám phá X-Filiate</strong><button class="menu-close" id="menuClose" aria-label="Đóng menu"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-close.png" alt=""></button></div><div class="mobile-links"><a href="#offers">Chương Trình</a><a href="#offers">Ưu Đãi</a><a href="#ecosystem">Về Chúng tôi</a><a href="#blog">Blog</a><a href="#ecosystem">Hệ Sinh Thái</a></div><div class="mobile-actions"><a class="btn" href="#login">Đăng nhập</a><a class="btn primary" href="#register">Đăng ký</a></div></div></div>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="mobile-panel" role="dialog" aria-modal="true"><div class="mobile-head"><strong>Khám phá XFILIATE</strong><button class="menu-close" id="menuClose" aria-label="Đóng menu"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-close.png" alt=""></button></div><div class="mobile-links">
+    <div class="mobile-group"><a href="#">Trang chủ</a></div>
+    <div class="mobile-group"><strong>Về XFILIATE</strong><a href="#about">Giới thiệu</a><a href="#news">Tin tức &amp; Sự kiện</a><a href="#careers">Tuyển dụng</a><a href="#contact">Liên hệ</a></div>
+    <div class="mobile-group"><strong>Publisher</strong><a href="#benefits">Chính sách Đối tác Publisher</a><a href="#register">Hỗ trợ Publisher mới</a><a href="#faq">FAQ</a></div>
+    <div class="mobile-group"><strong>Brand</strong><a href="#inventory">Hệ sinh thái</a><a href="#inventory">Tài nguyên</a></div>
+  </div><div class="mobile-actions"><a class="btn" href="#login">Đăng nhập</a><a class="btn primary" href="#register">Đăng ký</a></div></div></div>
 
   <main>
     <section class="hero"><video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="assets/hero-bg-poster.jpg" aria-hidden="true"><source src="assets/hero-bg.mp4" type="video/mp4"></video><div class="wrap hero-grid">
-      <div class="hero-copy"><p class="eyebrow">#1 Hệ thống Affiliate về iGaming &amp; Betting</p><h1>Kiếm tiền bền vững cùng XFILIATE</h1><p class="lead">Tiếp cận hàng trăm chiến dịch uy tín, tracking minh bạch và đội ngũ hỗ trợ sát sao. Bắt đầu đúng cách, tối ưu hiệu quả và phát triển nguồn thu lâu dài.</p><div class="hero-actions"><a class="btn primary" href="#register">Bắt đầu kiếm tiền →</a><span class="micro-note">Miễn phí đăng ký · Thiết lập nhanh</span></div><div class="usp-grid"><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-commission.png" alt=""></span><span class="usp-text">Hoa hồng<br>cạnh tranh</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-fast-payment.png" alt=""></span><span class="usp-text">Thanh toán<br>nhanh chóng</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-security.png" alt=""></span><span class="usp-text">Công cụ bảo mật<br>hiện đại</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-flexible-payment.png" alt=""></span><span class="usp-text">Thanh toán<br>linh hoạt</span></div></div></div>
+      <div class="hero-copy"><p class="eyebrow"># Affiliate <span class="keep">iGaming</span> số 1 Việt Nam</p><h1>Kiếm tiền bền vững cùng XFILIATE</h1><p class="lead">Traffic chất lượng. Deal độc quyền. Thu nhập vượt trội.</p><div class="hero-actions"><a class="btn primary" href="#register">Bắt đầu kiếm tiền →</a><a class="btn secondary" href="#offers">Khám phá deal</a><span class="micro-note">Miễn phí đăng ký · Thiết lập nhanh</span></div><div class="usp-grid"><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-commission.png" alt=""></span><span class="usp-text">Hoa hồng<br>cao</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-fast-payment.png" alt=""></span><span class="usp-text">Thanh toán<br>nhanh</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-security.png" alt=""></span><span class="usp-text">Thương hiệu<br>uy tín</span></div><div class="usp"><span class="icon"><img src="assets/icons-liquid/usp-flexible-payment.png" alt=""></span><span class="usp-text">Hỗ trợ<br>1:1</span></div></div></div>
       <div class="hero-side"><div class="hero-proof"><canvas id="matrixCanvas"></canvas><div class="hero-brand-symbol" aria-hidden="true"><img src="assets/x-filiate-symbol-polished-gold.png" alt=""></div><span class="proof-label">XFILIATE DASHBOARD · TRỰC TIẾP</span><div class="proof-card"><strong>Hiệu suất chiến dịch</strong><div class="dash-mini"><span>Doanh thu 6 tháng<b>1.500 tỷ</b></span><span>Chuyển đổi<b>182.640</b></span><span>Tăng trưởng<b>+466,7%</b></span></div><div class="mini-bars"><i style="--h:18%"></i><i style="--h:27%"></i><i style="--h:37%"></i><i style="--h:47%"></i><i style="--h:65%"></i><i style="--h:100%"></i></div></div></div></div>
     </div></section>
-    <div class="marquee-band" aria-hidden="true"><div class="marquee-track"><div class="marquee-item">Làm Affiliate thông minh hơn <span class="marquee-star"></span> Tăng trưởng xa hơn <span class="marquee-star"></span> Tracking Real-time <span class="marquee-star"></span> Ưu đãi cao cấp <span class="marquee-star"></span></div><div class="marquee-item">Làm Affiliate thông minh hơn <span class="marquee-star"></span> Tăng trưởng xa hơn <span class="marquee-star"></span> Tracking Real-time <span class="marquee-star"></span> Ưu đãi cao cấp <span class="marquee-star"></span></div></div></div>
+    <div class="marquee-band hero-marquee" aria-hidden="true"><div class="marquee-track"><div class="marquee-item">Deal độc quyền <span class="marquee-star"></span> Traffic chất lượng <span class="marquee-star"></span> Tracking minh bạch <span class="marquee-star"></span> Thu nhập vượt trội <span class="marquee-star"></span></div><div class="marquee-item">Deal độc quyền <span class="marquee-star"></span> Traffic chất lượng <span class="marquee-star"></span> Tracking minh bạch <span class="marquee-star"></span> Thu nhập vượt trội <span class="marquee-star"></span></div></div></div>
 
-    <section class="metrics"><div class="wrap"><h2 class="metrics-title">Nền tảng được tin chọn</h2><div class="metrics-grid"><div class="metric"><strong>100+</strong><span>Nhà cái uy tín</span></div><div class="metric"><strong>500+</strong><span>Chiến dịch đang chạy</span></div><div class="metric"><strong>20K+</strong><span>Đối tác toàn quốc</span></div><div class="metric"><strong>1,500 tỷ</strong><span>Hoa hồng đã chi trả</span></div></div></div></section>
+    <section class="metrics"><div class="wrap"><h2 class="metrics-title">Hệ thống được tin chọn</h2><div class="metrics-grid"><div class="metric"><strong>100+</strong><span>Nhà cái lớn, uy tín</span></div><div class="metric"><strong>1,000+</strong><span>Đối tác Affiliate</span></div><div class="metric"><strong>200+</strong><span>Deal độc quyền</span></div><div class="metric"><strong>1,000 tỷ</strong><span>Hoa hồng đã chi trả</span></div></div></div></section>
 
     <section class="strategic-partners" aria-labelledby="partnersTitle">
       <div class="partner-heading"><p class="eyebrow">Mạng lưới hàng đầu</p><h2 id="partnersTitle">Đối tác chiến lược</h2><p>Đồng hành cùng những thương hiệu uy tín trong hệ sinh thái iGaming &amp; Betting.</p></div>
@@ -473,12 +620,32 @@
       </div>
     </section>
 
-    <section class="audience" id="audience"><div class="wrap"><div class="audience-head"><p class="eyebrow">Dành cho mọi mô hình</p><h2>X-Filiate phù hợp với cách bạn tăng trưởng</h2><p>Một nền tảng, đầy đủ công cụ cho publisher cá nhân, đội nhóm và hệ thống quy mô lớn.</p></div><div class="audience-grid">
-      <article class="audience-card"><img src="assets/audience-seo.png" alt="SEO Publisher"><div class="audience-copy"><h3>SEO Publisher</h3><p>Hệ thống Landing Page tối ưu chuyển đổi.</p></div></article>
-      <article class="audience-card"><img src="assets/audience-digital.png" alt="Digital Marketer"><div class="audience-copy"><h3>Digital Marketer</h3><p>Tracking Real-time chính xác. Minh bạch doanh thu.</p></div></article>
-      <article class="audience-card"><img src="assets/audience-kol-koc.png" alt="KOL và KOC"><div class="audience-copy"><h3>KOL &amp; KOC</h3><p>Hoa hồng cạnh tranh nhất trong các ngành Affiliate.</p></div></article>
-      <article class="audience-card"><img src="assets/audience-system-partner.png" alt="Đối tác hệ thống"><div class="audience-copy"><h3>Đối tác hệ thống</h3><p>API &amp; Postback linh hoạt cùng hệ sinh thái tăng trưởng.</p></div></article>
-    </div></div></section>
+    <section class="audience" id="audience"><div class="wrap"><div class="audience-head"><p class="eyebrow">XFILIATE dành cho ai?</p><h2>Traffic nào cũng có deal phù hợp</h2><p>Từ traffic tự nhiên đến cộng đồng và đội ngũ vận hành quy mô lớn, <span class="keep">XFILIATE</span> giúp bạn chọn đúng chiến dịch và theo dõi hiệu quả minh bạch.</p></div><div class="audience-grid">
+      <article class="audience-card"><img src="assets/audience-seo.png" alt="Chủ website SEO"><div class="audience-copy"><h3>Chủ website SEO</h3><p>Biến traffic tự nhiên thành doanh thu với deal ổn định, tracking minh bạch.</p></div></article>
+      <article class="audience-card"><img src="assets/audience-digital.png" alt="Media Buyer"><div class="audience-copy"><h3>Media Buyer</h3><p>Tiếp cận deal cạnh tranh, theo dõi <span class="keep">Real-time</span> và tối ưu hiệu quả.</p></div></article>
+      <article class="audience-card"><img src="assets/audience-system-partner.png" alt="Agency và Affiliate Team"><div class="audience-copy"><h3>Agency &amp; <span class="keep">Affiliate Team</span></h3><p>Mở rộng chiến dịch, scale traffic và quản lý hiệu suất tập trung.</p></div></article>
+      <article class="audience-card"><img src="assets/blog-traffic-sources.png" alt="Chủ cộng đồng Facebook và Telegram"><div class="audience-copy"><h3>Chủ cộng đồng <span class="keep">Facebook/Telegram</span></h3><p>Khai thác cộng đồng với chiến dịch và nội dung phù hợp.</p></div></article>
+      <article class="audience-card"><img src="assets/audience-kol-koc.png" alt="KOL và KOC"><div class="audience-copy"><h3><span class="keep">KOL/KOC</span></h3><p>Biến sức ảnh hưởng thành thu nhập từ các chiến dịch phù hợp.</p></div></article>
+    </div><div class="audience-cta"><a class="btn" href="#offers">Chọn chiến dịch →</a></div></div></section>
+
+    <section class="benefits" id="benefits"><div class="wrap">
+      <div class="benefits-head"><div><p class="eyebrow">Lợi ích nổi bật</p><h2>Lợi thế giúp Publisher tăng trưởng bền vững</h2></div><p>Từ chính sách độc quyền đến hệ thống tracking và đội ngũ đồng hành, mọi yếu tố đều được thiết kế để giúp đối tác tối ưu doanh thu lâu dài.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span class="benefit-icon">01</span><h3>Deal độc quyền</h3><p>Tiếp cận chiến dịch và chính sách dành riêng cho Publisher XFILIATE.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">02</span><h3>Nhà cái uy tín</h3><p>An tâm triển khai traffic với cơ chế ký quỹ đảm bảo và đối soát rõ ràng.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">03</span><h3>Hoa hồng cao</h3><p>Tối ưu thu nhập với chính sách cạnh tranh theo từng nguồn traffic.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">04</span><h3>Tracking minh bạch</h3><p>Theo dõi click, chuyển đổi, doanh thu và hoa hồng trên cùng hệ thống.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">05</span><h3>Hỗ trợ tối ưu</h3><p>Phân tích hiệu quả và đề xuất giải pháp cải thiện chiến dịch.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">06</span><h3>Support 1:1</h3><p>Đồng hành trực tiếp từ chọn deal, triển khai đến đối soát.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">07</span><h3>Thanh toán đa dạng</h3><p>Nhận chi trả qua crypto, ví điện tử hoặc ngân hàng một cách linh hoạt.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">08</span><h3>Phát triển dài hạn</h3><p>Dữ liệu, công cụ và nguồn lực sẵn sàng để bạn mở rộng quy mô.</p></article>
+      </div>
+      <div class="benefit-summary">
+        <div class="benefit-offer"><small>Publisher mới</small><strong>Ưu đãi đặc biệt khi bắt đầu chiến dịch đầu tiên.</strong><a href="#register">Nhận ưu đãi →</a></div>
+        <div class="benefit-offer"><small>Tài nguyên đối tác</small><strong>Kho nội dung, công cụ và tài khoản tăng trưởng.</strong><a href="#inventory">Khám phá tài nguyên →</a></div>
+        <div class="benefit-total"><small>Tổng hoa hồng cho đối tác</small><strong data-total="1000">0 tỷ+</strong><span>Đã được đối soát và chi trả minh bạch.</span></div>
+      </div>
+    </div></section>
 
     <section class="revenue-trust" aria-labelledby="trustTitle"><div class="wrap"><div class="trust-shell">
       <div class="trust-copy"><p class="eyebrow">Doanh thu đảm bảo</p><h2 id="trustTitle">THANH TOÁN UY TÍN — BỀN VỮNG PHÁT TRIỂN</h2><p class="trust-lead">Tại <strong>XFILIATE</strong>, khi khách hàng mở chiến dịch đều có khoản ghi trước trị giá <strong>5 triệu USDT</strong>.</p><p class="trust-signoff">Niềm tin của các bạn — Uy tín của chúng tôi.</p></div>
@@ -487,30 +654,38 @@
 
     <section class="ecosystem" id="ecosystem"><div class="wrap"><div class="eco-shell"><div class="eco-head"><div><p class="eyebrow">Hệ sinh thái X-Filiate</p><h2>Không chỉ là một liên kết Affiliate.</h2><p class="intro">Đội ngũ hỗ trợ tận tâm đồng hành từ ngày đầu để bạn có thể kiếm tiền ngay khi bắt đầu, không cần kinh nghiệm.</p></div><div class="eco-visual-b"><div class="eco-orbit"></div><div class="eco-core-b"><img src="assets/x-filiate-symbol-final.svg" alt="X-Filiate"></div><span class="eco-pill ep1">500+ chiến dịch</span><span class="eco-pill ep2">Tracking 99,9%</span><span class="eco-pill ep3">Cộng đồng 20K+</span><span class="eco-pill ep4">Hỗ trợ 24/7</span></div></div><div class="eco-list"><div class="eco-item"><span class="step">01</span><div><strong>Thiết lập cá nhân hoá</strong><p>Hỗ trợ tài khoản và liên kết Affiliate cá nhân hoá.</p></div></div><div class="eco-item"><span class="step">02</span><div><strong>Cộng đồng thực chiến</strong><p>Chia sẻ kinh nghiệm thực tế mỗi ngày.</p></div></div><div class="eco-item"><span class="step">03</span><div><strong>Khởi động trong 60 phút</strong><p>Hiểu hệ thống qua lớp học khởi động nhanh.</p></div></div><div class="eco-item"><span class="step">04</span><div><strong>Công cụ tăng doanh thu</strong><p>Phát triển website, theo dõi và tối ưu hiệu suất.</p></div></div></div><div class="eco-cta"><strong>Nhanh chóng. Gọn gàng. Hiệu quả ngay từ bước đầu.</strong><a class="btn primary" href="#register">Đăng ký ngay →</a></div></div></div></section>
 
-    <section class="symbiosis" id="symbiosis"><div class="wrap symbiosis-grid">
-      <div class="symbiosis-copy"><p class="eyebrow">Hệ sinh thái cộng sinh</p><h2>Một kết nối.<br>Nhiều động lực tăng trưởng.</h2><p>XFILIATE kết nối Publisher, KOL và KOC với các nền tảng đối tác có khả năng khuếch đại traffic, nội dung và doanh thu trong cùng một hệ sinh thái.</p><div class="symbiosis-audience"><span>Publisher</span><span>KOL</span><span>KOC</span><span>Đối tác tăng trưởng</span></div></div>
+    <section class="symbiosis" id="inventory"><div class="wrap symbiosis-grid">
+      <div class="symbiosis-copy"><p class="eyebrow">Hệ sinh thái hỗ trợ tăng trưởng</p><h2>Tài nguyên đặc thù để đối tác mở rộng quy mô.</h2><p><span class="keep">Inventory Hub</span> kết nối các nguồn lực cần thiết giúp Publisher, <span class="keep">KOL/KOC</span> triển khai nhanh hơn, mở rộng traffic và tăng trưởng doanh thu bền vững.</p><div class="inventory-list"><span>Kho nội dung web khổng lồ</span><span>Nguồn tool và API miễn phí</span><span>Nguồn tài khoản quảng cáo, social đa dạng</span></div><a class="btn inventory-cta" href="#">Khám phá Inventory Hub →</a></div>
       <div class="symbiosis-map" aria-label="Sơ đồ hệ sinh thái cộng sinh XFILIATE">
         <div class="synergy-core"><img src="assets/x-filiate-final.svg" alt="XFILIATE"></div>
-        <div class="synergy-orbit so1"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-website.png" alt=""></span>Site Publisher</div></div>
+        <div class="synergy-orbit so1"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-website.png" alt=""></span>Kho website</div></div>
         <div class="synergy-orbit so2"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-community.png" alt=""></span>Cộng đồng</div></div>
-        <div class="synergy-orbit so3"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-advertising.png" alt=""></span>Quảng cáo</div></div>
-        <div class="synergy-orbit so4"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-movie.png" alt=""></span>Kho nội dung phim</div></div>
-        <div class="synergy-orbit so5"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-book.png" alt=""></span>Kho nội dung truyện</div></div>
+        <div class="synergy-orbit so3"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-advertising.png" alt=""></span>Tài khoản Ads</div></div>
+        <div class="synergy-orbit so4"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-movie.png" alt=""></span>Kho nội dung</div></div>
+        <div class="synergy-orbit so5"><div class="synergy-node"><span><img src="assets/icons-liquid/eco-book.png" alt=""></span>Tool &amp; API</div></div>
       </div>
     </div></section>
 
-    <section class="offers" id="offers"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Chiến dịch đang dẫn đầu</p><h2>Ưu đãi nổi bật</h2><p>So sánh hoa hồng và chọn chiến dịch phù hợp nhất.</p></div><div class="slider-tools"><button class="arrow" id="prev" aria-label="Trang ưu đãi trước"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-left.png" alt=""></button><div class="slider-pages"><button class="page-btn active" data-page="0">1</button><button class="page-btn" data-page="1">2</button><button class="page-btn" data-page="2">3</button></div><button class="arrow" id="next" aria-label="Trang ưu đãi tiếp theo"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-right.png" alt=""></button></div></div><div class="campaign-window"><div class="campaign-track" id="campaignTrack">
+    <section class="offers" id="offers"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Deal dành riêng cho đối tác</p><h2>Top Deal độc quyền</h2><p>So sánh chính sách, hoa hồng và chọn chiến dịch phù hợp nhất với nguồn traffic của bạn.</p></div><div class="slider-tools"><button class="arrow" id="prev" aria-label="Trang ưu đãi trước"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-left.png" alt=""></button><div class="slider-pages"><button class="page-btn active" data-page="0">1</button><button class="page-btn" data-page="1">2</button><button class="page-btn" data-page="2">3</button></div><button class="arrow" id="next" aria-label="Trang ưu đãi tiếp theo"><img class="ui-liquid-icon" src="assets/icons-liquid/ui-right.png" alt=""></button></div></div><div class="campaign-window"><div class="campaign-track" id="campaignTrack">
       <div class="campaign-page"><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/win79.png" alt="Win79"></span></div><div class="campaign-body"><div class="brand">Win79 Premium</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">600.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/hitclub.png" alt="HitClub"></span></div><div class="campaign-body"><div class="brand">HitClub Partner</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">580.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/86bet.png" alt="86Bet"></span></div><div class="campaign-body"><div class="brand">86Bet Sports</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">720.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/may88.png" alt="May88"></span></div><div class="campaign-body"><div class="brand">May88 VIP</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">650.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/zbet.png" alt="ZBet"></span></div><div class="campaign-body"><div class="brand">ZBet Affiliate</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">550.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article></div>
       <div class="campaign-page"><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/vivu88.png" alt="Vivu88"></span></div><div class="campaign-body"><div class="brand">Vivu88</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">680.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/yo88.png" alt="YO88"></span></div><div class="campaign-body"><div class="brand">YO88</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">620.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/five88.png" alt="Five88"></span></div><div class="campaign-body"><div class="brand">Five88</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">700.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/fo88.png" alt="FO88"></span></div><div class="campaign-body"><div class="brand">FO88</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">590.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/gemwin.png" alt="GemWin"></span></div><div class="campaign-body"><div class="brand">GemWin</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">750.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article></div>
       <div class="campaign-page"><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/febet.png" alt="Febet"></span></div><div class="campaign-body"><div class="brand">Febet Partner</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">690.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/say88.png" alt="Say88"></span></div><div class="campaign-body"><div class="brand">Say88 Premium</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">640.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/topbet.png" alt="TopBet"></span></div><div class="campaign-body"><div class="brand">TopBet Affiliate</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">710.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/xo88.png" alt="XO88"></span></div><div class="campaign-body"><div class="brand">XO88 Sports</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">630.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article><article class="campaign"><div class="campaign-image"><span class="brand-logo"><img src="assets/partners/nhatvip.png" alt="Nhất VIP"></span></div><div class="campaign-body"><div class="brand">Nhất VIP</div><div class="commission-label">Hoa hồng CPA</div><div class="commission">730.000đ</div><div class="campaign-meta"><span class="tag">CPA</span><a class="detail" href="#">Chi tiết →</a></div></div></article></div>
     </div></div><div class="offers-all"><a class="btn" href="#">Xem tất cả chương trình →</a></div></div></section>
 
     <section class="testimonials"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Đối tác nói gì</p><h2>Được kiểm chứng bởi cộng đồng</h2></div><p>Trải nghiệm thực tế từ Publisher đang tăng trưởng cùng X-Filiate.</p></div><div class="quotes"><article class="quote"><div><div class="quote-mark">“</div><p>Dashboard trực quan, số liệu cập nhật nhanh. Doanh thu đội ngũ mình tăng hơn 40% sau hai tháng.</p></div><div class="user"><span class="avatar"><img src="assets/avatar-minh-nguyen.png" alt="Minh Nguyễn"></span><div><strong>Minh Nguyễn</strong><small>Performance Publisher</small></div></div></article><article class="quote"><div><div class="quote-mark">“</div><p>Đội ngũ hỗ trợ hiểu nghề và tư vấn chiến dịch rất sát với tệp traffic của mình.</p></div><div class="user"><span class="avatar"><img src="assets/avatar-ha-linh.png" alt="Hà Linh"></span><div><strong>Hà Linh</strong><small>Affiliate Creator</small></div></div></article><article class="quote"><div><div class="quote-mark">“</div><p>Thanh toán đúng hẹn, tracking minh bạch và nhiều chiến dịch tốt để hợp tác lâu dài.</p></div><div class="user"><span class="avatar"><img src="assets/avatar-tuan-khang.png" alt="Tuấn Khang"></span><div><strong>Tuấn Khang</strong><small>SEO Publisher</small></div></div></article></div></div></section>
-    <div class="marquee-band reverse" aria-hidden="true"><div class="marquee-track"><div class="marquee-item">500+ Chiến dịch <span class="marquee-star"></span> 20K+ Đối tác <span class="marquee-star"></span> 1.500 Tỷ đã chi trả <span class="marquee-star"></span> Hỗ trợ 24/7 <span class="marquee-star"></span></div><div class="marquee-item">500+ Chiến dịch <span class="marquee-star"></span> 20K+ Đối tác <span class="marquee-star"></span> 1.500 Tỷ đã chi trả <span class="marquee-star"></span> Hỗ trợ 24/7 <span class="marquee-star"></span></div></div></div>
+    <div class="marquee-band reverse community-marquee" aria-hidden="true"><div class="marquee-track"><div class="marquee-item">500+ Chiến dịch <span class="marquee-star"></span> 20K+ Đối tác <span class="marquee-star"></span> 1.500 Tỷ đã chi trả <span class="marquee-star"></span> Hỗ trợ 24/7 <span class="marquee-star"></span></div><div class="marquee-item">500+ Chiến dịch <span class="marquee-star"></span> 20K+ Đối tác <span class="marquee-star"></span> 1.500 Tỷ đã chi trả <span class="marquee-star"></span> Hỗ trợ 24/7 <span class="marquee-star"></span></div></div></div>
 
-    <section class="blog" id="blog"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Blog · Hướng dẫn</p><h2>Kiến thức để bắt đầu đúng</h2></div></div><div class="posts"><article class="post featured"><div class="post-image" style="background-image:url('assets/blog-affiliate-roadmap.png')"></div><div class="post-body"><span class="commission-label">Cẩm nang bắt đầu · 8 phút</span><h3>Affiliate Marketing là gì? Lộ trình tạo thu nhập bền vững năm 2026</h3><p>Từ cách chọn chiến dịch đến tối ưu chuyển đổi cho traffic đầu tiên.</p><a class="read" href="#">Đọc bài viết →</a></div></article><div class="post-side-grid"><article class="post"><div class="post-image" style="background-image:url('assets/blog-conversion-rate.png')"></div><div class="post-body"><span class="commission-label">Tối ưu</span><h3>5 cách tăng CR cho landing page Betting</h3><p>Những thay đổi nhỏ tạo khác biệt lớn.</p></div></article><article class="post"><div class="post-image" style="background-image:url('assets/blog-case-study-growth.png')"></div><div class="post-body"><span class="commission-label">Nghiên cứu tình huống</span><h3>Từ 0 đến 100 triệu hoa hồng mỗi tháng</h3><p>Chiến lược thực tế từ Publisher.</p></div></article><article class="post"><div class="post-image" style="background-image:url('assets/blog-traffic-sources.png')"></div><div class="post-body"><span class="commission-label">Chiến lược Traffic</span><h3>7 nguồn traffic hiệu quả cho người mới</h3><p>Xây dựng traffic đa kênh bền vững.</p></div></article><article class="post"><div class="post-image" style="background-image:url('assets/blog-epc-performance.png')"></div><div class="post-body"><span class="commission-label">Hiệu suất</span><h3>Cách tối ưu EPC và hiệu suất mỗi tuần</h3><p>Đọc đúng dữ liệu để tăng lợi nhuận.</p></div></article></div></div><div class="blog-all"><a class="btn" href="#">Xem tất cả →</a></div></div></section>
+    <section class="hot-news" id="news"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Tin nóng</p><h2>Cập nhật mới từ hệ sinh thái</h2></div><p>Các tin đáng chú ý về thương hiệu, chiến dịch và cơ hội tăng trưởng dành cho đối tác.</p></div>
+      <div class="hot-news-grid">
+        <article class="news-card featured"><div class="news-image" style="background-image:url('assets/blog-affiliate-roadmap.png')"></div><div class="news-copy"><small>Tin nổi bật · 31/07/2026</small><h3>XFILIATE mở rộng mạng lưới Deal độc quyền cho Publisher Việt Nam</h3><p>Thêm nhiều chiến dịch mới, chính sách cạnh tranh và nguồn lực hỗ trợ triển khai nhanh.</p></div></article>
+        <article class="news-card"><div class="news-image" style="background-image:url('assets/blog-case-study-growth.png')"></div><div class="news-copy"><small>Sự kiện đối tác</small><h3>Chương trình tăng tốc doanh thu dành cho Publisher mới</h3><p>Ưu đãi khởi động và tư vấn 1:1 trong giai đoạn đầu.</p></div></article>
+        <article class="news-card"><div class="news-image" style="background-image:url('assets/blog-epc-performance.png')"></div><div class="news-copy"><small>Cập nhật hệ thống</small><h3>Dashboard bổ sung báo cáo hiệu suất theo nguồn traffic</h3><p>Theo dõi chuyển đổi và tối ưu EPC trực quan hơn.</p></div></article>
+      </div>
+      <div class="blog-all"><a class="btn" href="#">Xem tất cả tin tức →</a></div>
+    </div></section>
     <section class="member-register" id="register"><div class="wrap"><div class="member-shell">
-      <div class="member-form-panel"><p class="eyebrow">Đăng ký thành viên</p><h2>Bắt đầu hành trình tăng trưởng cùng XFILIATE.</h2><p>Để lại thông tin để đội ngũ tư vấn lựa chọn chiến dịch và thiết lập tài khoản phù hợp với mô hình của bạn.</p>
+      <div class="member-form-panel"><p class="eyebrow">Đăng ký thành viên</p><h2>Sẵn sàng tăng thu nhập vượt trội cùng XFILIATE?</h2><p>Nhận ngay ưu đãi dành cho Đối tác mới. Đội ngũ XFILIATE sẽ tư vấn chiến dịch và thiết lập tài khoản phù hợp với mô hình của bạn.</p><div class="final-cta-actions"><a class="btn primary" href="#memberForm">Đăng ký ngay →</a><button class="btn support-inline" type="button" data-open-support>Chat với Support</button></div>
         <form class="member-form" id="memberForm"><div class="member-fields">
           <div class="member-field"><label for="memberName">Họ và tên</label><input id="memberName" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A" required></div>
           <div class="member-field"><label for="memberPhone">Số điện thoại</label><input id="memberPhone" name="phone" type="tel" autocomplete="tel" placeholder="09xx xxx xxx" required></div>
@@ -519,10 +694,16 @@
           <div class="member-field full"><label for="memberChannel">Kênh hoặc website đang phát triển</label><input id="memberChannel" name="channel" type="url" inputmode="url" placeholder="https:// hoặc đường dẫn kênh mạng xã hội"></div>
         </div><div class="member-form-foot"><span class="member-privacy">Bằng việc gửi thông tin, bạn đồng ý để XFILIATE liên hệ tư vấn về chương trình phù hợp.</span><button class="member-submit" type="submit">Đăng ký ngay →</button></div><p class="member-feedback" id="memberFeedback" role="status" aria-live="polite"></p></form>
       </div>
-      <div class="member-visual" aria-hidden="true"><div class="member-symbol"><img src="assets/x-filiate-symbol-polished-gold.png" alt=""></div><span class="member-float mf1">500+ chiến dịch</span><span class="member-float mf2">Tracking Real-time</span><span class="member-float mf3">Hỗ trợ 24/7</span><div class="member-visual-copy"><strong>Gia nhập hệ sinh thái</strong><p>Minh bạch dữ liệu. Đa dạng chiến dịch. Đồng hành từ ngày đầu tiên.</p></div></div>
+      <div class="member-visual" aria-hidden="true"><div class="member-symbol"><img src="assets/x-filiate-symbol-polished-gold.png" alt=""></div><span class="member-float mf1">200+ Deal độc quyền</span><span class="member-float mf2">Tracking Real-time</span><span class="member-float mf3">Hỗ trợ 1:1</span><div class="member-visual-copy"><strong>Gia nhập hệ sinh thái</strong><p>Traffic chất lượng. Chính sách cạnh tranh. Đồng hành từ ngày đầu tiên.</p></div></div>
     </div></div></section>
   </main>
-  <footer><div class="wrap"><div class="footer-grid"><div><div class="footer-logo"><img src="assets/x-filiate-final.svg" alt="X-Filiate"></div><p>Nền tảng Affiliate iGaming &amp; Betting giúp đối tác phát triển nguồn thu bền vững.</p><a class="icons8-credit" href="https://icons8.com/icons/liquid-glass" target="_blank" rel="noopener">Biểu tượng Liquid Glass từ Icons8</a></div><div><h3>Khám phá</h3><a href="#offers">Chương trình</a><a href="#offers">Ưu đãi</a><a href="#ecosystem">Về chúng tôi</a></div><div><h3>Hỗ trợ</h3><a href="#">Trung tâm trợ giúp</a><a href="#">Điều khoản</a><a href="#">Bảo mật</a></div><div><h3>Liên hệ</h3><p>support@x-filiate.example</p><p>Thứ 2–Chủ nhật<br>08:00–22:00</p></div></div><div class="copyright"><span>© 2026 X-Filiate. Bảo lưu mọi quyền.</span><span>Phương án B · Tin cậy là ưu tiên</span></div></div></footer>
+  <footer id="contact"><div class="wrap"><div class="footer-grid">
+    <div><div class="footer-logo"><img src="assets/x-filiate-final.svg" alt="X-Filiate"></div><p>Nền tảng Affiliate iGaming &amp; Betting giúp đối tác phát triển nguồn thu bền vững.</p><div class="social-links" aria-label="Mạng xã hội"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Telegram">↗</a></div><a class="icons8-credit" href="https://icons8.com/icons/liquid-glass" target="_blank" rel="noopener">Biểu tượng Liquid Glass từ Icons8</a></div>
+    <div><h3>Về XFILIATE</h3><a href="#about">Giới thiệu</a><a href="#news">Tin tức &amp; Sự kiện</a><a href="#careers">Tuyển dụng</a><a href="#contact">Liên hệ</a></div>
+    <div><h3>Publisher</h3><a href="#benefits">Chính sách đối tác</a><a href="#register">Hỗ trợ Publisher mới</a><a href="#faq">FAQ</a></div>
+    <div><h3>Brand &amp; Tài nguyên</h3><a href="#inventory">Hệ sinh thái</a><a href="#inventory">Inventory Hub</a><a href="#offers">Top Deal</a></div>
+    <div><h3>Hỗ trợ</h3><a href="#" data-open-support>Chat với Support</a><a href="#">Điều khoản</a><a href="#">Bảo mật</a><p>support@x-filiate.example</p></div>
+  </div><div class="copyright"><span>© 2026 XFILIATE. Bảo lưu mọi quyền.</span><span>Affiliate iGaming số 1 Việt Nam</span></div></div></footer>
   <aside class="support-chat" id="supportChatPanel" aria-hidden="true" aria-label="Khung trò chuyện hỗ trợ">
     <div class="support-chat-head"><span class="support-chat-avatar">X</span><div class="support-chat-title"><strong>Hỗ trợ XFILIATE</strong><small>Đang trực tuyến · Phản hồi nhanh</small></div><button class="support-chat-close" id="supportChatClose" type="button" aria-label="Đóng khung chat"><img src="assets/icons-liquid/ui-close.png" alt=""></button></div>
     <div class="support-chat-messages" id="supportChatMessages" aria-live="polite"><div class="chat-bubble support">Xin chào! XFILIATE có thể hỗ trợ bạn lựa chọn chiến dịch hoặc thiết lập tài khoản như thế nào?</div></div>
@@ -547,6 +728,7 @@
 
     document.querySelectorAll('.partner-track').forEach(track=>{
       const row=track.closest('.partner-row');
+      if(!row.offsetParent)return;
       const sourceGroup=track.querySelector('.partner-group');
       while(track.children.length<3){
         const clone=sourceGroup.cloneNode(true);
@@ -605,7 +787,7 @@
       },{passive:true});
     }
 
-    const revealTargets=[...document.querySelectorAll('.section-head,.audience-head,.metrics-grid,.audience-card,.eco-shell,.symbiosis-grid,.campaign,.quote,.post,.member-shell,.footer-grid')];
+    const revealTargets=[...document.querySelectorAll('.section-head,.audience-head,.metrics-grid,.audience-card,.benefits-head,.benefit-card,.benefit-summary,.eco-shell,.symbiosis-grid,.campaign,.quote,.post,.news-card,.member-shell,.footer-grid')];
     revealTargets.forEach((el,i)=>{el.classList.add('reveal');el.style.setProperty('--delay',`${(i%5)*90}ms`);if(el.matches('.eco-shell,.post.featured'))el.classList.add('from-left')});
     const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');revealObserver.unobserve(entry.target)}}),{threshold:.13,rootMargin:'0px 0px -35px'});
     revealTargets.forEach(el=>revealObserver.observe(el));
@@ -613,6 +795,11 @@
     const metricValues=[...document.querySelectorAll('.metric strong')];
     const metricObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;metricValues.forEach((el,index)=>{const raw=el.textContent.trim(),value=Number(raw.replace(/[^0-9]/g,'')),suffix=raw.includes('K')?'K+':raw.includes('tỷ')?' tỷ':'+';const start=performance.now(),duration=1100+index*130;function tick(now){const p=Math.min(1,(now-start)/duration),e=1-Math.pow(1-p,3),n=Math.round(value*e);el.textContent=(suffix.includes('tỷ')?n.toLocaleString('en-US'):n)+suffix;if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)});metricObserver.disconnect()}),{threshold:.45});
     metricObserver.observe(document.querySelector('.metrics-grid'));
+    const totalCommission=document.querySelector('[data-total]');
+    if(totalCommission){
+      const totalObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;const value=Number(totalCommission.dataset.total),start=performance.now();function tick(now){const p=Math.min(1,(now-start)/1250),e=1-Math.pow(1-p,3);totalCommission.textContent=Math.round(value*e).toLocaleString('en-US')+' tỷ+';if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);totalObserver.disconnect()}),{threshold:.5});
+      totalObserver.observe(totalCommission);
+    }
 
     if(finePointer&&!reduceMotion){
       const dot=document.getElementById('cursorDot'),ring=document.getElementById('cursorRing');let mx=0,my=0,rx=0,ry=0;
@@ -632,6 +819,7 @@
     const supportChatToggle=document.getElementById('supportChatToggle'),supportChatPanel=document.getElementById('supportChatPanel'),supportChatClose=document.getElementById('supportChatClose'),supportChatForm=document.getElementById('supportChatForm'),supportChatInput=document.getElementById('supportChatInput'),supportChatMessages=document.getElementById('supportChatMessages');
     function setSupportChat(open){supportChatPanel.classList.toggle('open',open);supportChatPanel.setAttribute('aria-hidden',String(!open));supportChatToggle.setAttribute('aria-expanded',String(open));if(open)setTimeout(()=>supportChatInput.focus(),180);else supportChatToggle.focus()}
     supportChatToggle.addEventListener('click',()=>setSupportChat(!supportChatPanel.classList.contains('open')));
+    document.querySelectorAll('[data-open-support]').forEach(button=>button.addEventListener('click',e=>{e.preventDefault();setSupportChat(true)}));
     supportChatClose.addEventListener('click',()=>setSupportChat(false));
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&supportChatPanel.classList.contains('open'))setSupportChat(false)});
     document.addEventListener('pointerdown',e=>{if(supportChatPanel.classList.contains('open')&&!supportChatPanel.contains(e.target)&&!supportChatToggle.contains(e.target))setSupportChat(false)});
